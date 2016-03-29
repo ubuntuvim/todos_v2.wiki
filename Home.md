@@ -1,1 +1,7 @@
-Welcome to the todos_v2 wiki!
+# 天天清单使用教程
+
+在使用[天天清单](http://www.ddlisting.com)之前建议先用五分钟浏览一下本wiki。我们会为你详细解释[天天清单](http://www.ddlisting.com)是如何使用的！
+
+如果你有疑问欢迎给我留言，留言板地址：[feedback.ddlisting.com](http://feedback.ddlisting.com)。
+
+谢谢！
